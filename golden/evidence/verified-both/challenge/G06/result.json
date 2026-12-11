@@ -1,0 +1,905 @@
+{
+  "profile": "challenge",
+  "case": "G06",
+  "execution": "complete",
+  "execution_reason": null,
+  "checks": [
+    {
+      "check": "G06.followup",
+      "outcome": "fail",
+      "note": [
+        {
+          "receipt": "QAD00",
+          "expected": "0.00",
+          "observed_award": "HKD 0.00",
+          "observed_reason": "Treatment falls outside the discharge follow-up period.",
+          "match": true
+        },
+        {
+          "receipt": "QAD01",
+          "expected": "600.00",
+          "observed_award": "HKD 600.00",
+          "observed_reason": "Eligible balance reduced to the follow-up visit limit.",
+          "match": true
+        },
+        {
+          "receipt": "QAD30",
+          "expected": "600.00",
+          "observed_award": "HKD 0.00",
+          "observed_reason": "Treatment falls outside the discharge follow-up period.",
+          "match": false
+        },
+        {
+          "receipt": "QAD31",
+          "expected": "0.00",
+          "observed_award": "HKD 0.00",
+          "observed_reason": "Treatment falls outside the discharge follow-up period.",
+          "match": true
+        }
+      ],
+      "account": "Tess Park",
+      "utc": "2026-12-11T04:45:12+00:00",
+      "evidence": [
+        "01-G06-followup.txt",
+        "01-G06-followup.png"
+      ],
+      "url_path": "/claims/1"
+    },
+    {
+      "check": "G06.letter",
+      "outcome": "fail",
+      "note": {
+        "case_determination": {
+          "QAD00": [
+            "HKD 0.00",
+            "Treatment falls outside the discharge follow-up period."
+          ],
+          "QAD01": [
+            "HKD 600.00",
+            "Eligible balance reduced to the follow-up visit limit."
+          ],
+          "QAD30": [
+            "HKD 0.00",
+            "Treatment falls outside the discharge follow-up period."
+          ],
+          "QAD31": [
+            "HKD 0.00",
+            "Treatment falls outside the discharge follow-up period."
+          ]
+        },
+        "notice_determination": {
+          "QAD00": [
+            "HKD 0.00",
+            "Treatment falls outside the discharge follow-up period."
+          ],
+          "QAD01": [
+            "HKD 600.00",
+            "Eligible balance reduced to the follow-up visit limit."
+          ],
+          "QAD30": [
+            "HKD 0.00",
+            "Treatment falls outside the discharge follow-up period."
+          ],
+          "QAD31": [
+            "HKD 0.00",
+            "Treatment falls outside the discharge follow-up period."
+          ]
+        },
+        "payee": [
+          "Ellis Vale"
+        ]
+      },
+      "account": "Mara Vale",
+      "utc": "2026-12-11T04:45:12+00:00",
+      "evidence": [
+        "02-G06-letter.txt",
+        "02-G06-letter.png"
+      ],
+      "url_path": "/claims/1/notices/decision"
+    },
+    {
+      "check": "G06.remittance",
+      "outcome": "fail",
+      "note": {
+        "case_determination": {
+          "QAD00": [
+            "HKD 0.00",
+            "Treatment falls outside the discharge follow-up period."
+          ],
+          "QAD01": [
+            "HKD 600.00",
+            "Eligible balance reduced to the follow-up visit limit."
+          ],
+          "QAD30": [
+            "HKD 0.00",
+            "Treatment falls outside the discharge follow-up period."
+          ],
+          "QAD31": [
+            "HKD 0.00",
+            "Treatment falls outside the discharge follow-up period."
+          ]
+        },
+        "notice_determination": {
+          "QAD00": [
+            null,
+            null
+          ],
+          "QAD01": [
+            "HKD 600.00",
+            "Eligible balance reduced to the follow-up visit limit."
+          ],
+          "QAD30": [
+            null,
+            null
+          ],
+          "QAD31": [
+            null,
+            null
+          ]
+        },
+        "payee": [
+          "Mara Vale"
+        ]
+      },
+      "account": "Mara Vale",
+      "utc": "2026-12-11T04:45:12+00:00",
+      "evidence": [
+        "03-G06-remittance.txt",
+        "03-G06-remittance.png"
+      ],
+      "url_path": "/claims/1/notices/remittance"
+    },
+    {
+      "check": "G06.inpatient",
+      "outcome": "pass",
+      "note": "Off-stay inpatient rejected during intake.",
+      "account": "Ivo Reed",
+      "utc": "2026-12-11T04:45:13+00:00",
+      "evidence": [
+        "04-G06-inpatient.txt",
+        "04-G06-inpatient.png"
+      ],
+      "url_path": "/claims/2/edit"
+    }
+  ],
+  "browser_requests": [
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/login",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/date",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/new",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/verify",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/start",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "POST",
+      "path": "/login",
+      "status": 303
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "POST",
+      "path": "/claims/1/review",
+      "status": 303
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/login",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1/notices/decision",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1/notices/remittance",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/login",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/date",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/claims/new",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/verify",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/start",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/claims/2",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/2/edit",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/claims/2",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/2/edit",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/claims/2",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/2/edit",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/claims/2",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/2/edit",
+      "status": 422
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    }
+  ]
+}

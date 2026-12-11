@@ -1,0 +1,127 @@
+Skip to main content
+Harbor Fern
+Claims workspace
+MV
+Mara Vale
+Registered representative
+Switch account
+My claims
+Lab date
+Set date
+← Back to claims
+HF-C00001
+
+Medical claim for Robin Vale
+
+Draft
+
+Total paid by other insurer must match the payments allocated across expenses.
+
+Cover and identity
+Care
+Expenses
+Evidence
+Declaration
+Claim history
+Cover and identity
+Policy number
+HF-2048
+Insured person
+Robin Vale
+Policyholder
+Ellis Vale
+Applicant
+Mara Vale
+Registered payee
+Mara Vale
+Relationship
+Parent and registered representative
+Care
+Admission date
+Discharge date
+Care notes (optional)
+Expenses
+
+Enter amounts in HKD. Add a separate expense for each receipt.
+
+Expense 1
+Expense type
+Choose type
+Inpatient
+Follow-up
+Companion
+Service date
+Provider
+Receipt reference
+Claimed amount
+Other insurer paid
+Remove expense
+Expense 2
+Expense type
+Choose type
+Inpatient
+Follow-up
+Companion
+Service date
+Provider
+Receipt reference
+Claimed amount
+Other insurer paid
+Remove expense
+Expense 3
+Expense type
+Choose type
+Inpatient
+Follow-up
+Companion
+Service date
+Provider
+Receipt reference
+Claimed amount
+Other insurer paid
+Remove expense
+Add expense
+Other insurance
+No
+Yes
+Total paid by other insurer
+Evidence
+receipt-h-610.pdf
+Receipt · H-610 · 3 KB
+Remove
+receipt-f-620.pdf
+Receipt · F-620 · 3 KB
+Remove
+receipt-c-612.pdf
+Receipt · C-612 · 3 KB
+Remove
+kitebridge-payment-summary.pdf
+Other insurer summary · 3 KB
+Remove
+inpatient-statement-h-610.pdf
+Medical document · H-610 · 3 KB
+Remove
+kitebridge-itemised-statement-02.pdf
+Other insurer itemised statement · 3 KB
+Remove
+Evidence type
+Choose type
+Receipt
+Other insurer summary
+Other insurer itemised statement
+Medical document
+Associated receipt reference (optional)
+Choose file
+PDF, PNG, JPEG or TXT up to 8 MB each.
+Upload attachment
+Declaration
+Filing declaration
+I confirm the expense and other insurance details are accurate and I am authorised to file this claim.
+Save draft
+Submit claim
+Claim history
+Draft created
+Mara Vale
+4 Jul 2026
+Harbor Fern Claims
+Local training environment · Fictional records

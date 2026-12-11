@@ -1,0 +1,414 @@
+{
+  "profile": "challenge",
+  "case": "G03",
+  "execution": "complete",
+  "execution_reason": null,
+  "checks": [
+    {
+      "check": "G03.missing",
+      "outcome": "pass",
+      "note": {
+        "submitted": false,
+        "medical_document_feedback": true
+      },
+      "account": "Ivo Reed",
+      "utc": "2026-12-11T04:45:08+00:00",
+      "evidence": [
+        "01-G03-missing.txt",
+        "01-G03-missing.png"
+      ],
+      "url_path": "/claims/1/edit"
+    },
+    {
+      "check": "G03.complete",
+      "outcome": "pass",
+      "note": {
+        "claim": "HF-C00001",
+        "lines": [
+          {
+            "receipt": "I-618",
+            "expected": "1,175.45",
+            "observed_award": "HKD 1,175.45",
+            "observed_reason": "Eligible expense.",
+            "match": true
+          }
+        ]
+      },
+      "account": "Tess Park",
+      "utc": "2026-12-11T04:45:09+00:00",
+      "evidence": [
+        "02-G03-complete.txt",
+        "02-G03-complete.png"
+      ],
+      "url_path": "/claims/1"
+    }
+  ],
+  "browser_requests": [
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/login",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/date",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/claims/new",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/verify",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/start",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 422
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Ivo Reed",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "POST",
+      "path": "/login",
+      "status": 303
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "POST",
+      "path": "/claims/1/review",
+      "status": 303
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Tess Park",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    }
+  ]
+}

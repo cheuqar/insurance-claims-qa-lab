@@ -1,0 +1,12 @@
+# Golden verification follow-up
+
+The original [cases and expectations](cases.md) remain fixed. The first browser evidence revealed that multiple rules interact in the family decision, and that the applicant and assessor present the history separately. This follow-up isolates those effects. Its expected results were written before executing these probes.
+
+| Ref | Controlled check and expectation | Source |
+| --- | --- | --- |
+| G01.applicant-history | After the same June 30 filing and July 4 resubmission, reopen the decided claim in a fresh Mara Vale session. Her history records Submitted June 30 and Resubmitted July 4. This must hold alongside the assessor-side evidence in G01.revisions. | JAN A return for more information, MAP Evidence and advice rows 13–14 |
+| G06.letter and G06.remittance | Open both notices on the QAD follow-up decision. Compare them to the decision actually shown for that claim. Each notice names Mara Vale as registered payee and carries every adjudicated receipt, each award and each reason, including the lines paid zero. The business correctness of the award itself remains G06.followup. | NOTICE Check the recipient and determination, JAN Decision advice, SCHEDULE |
+| G07.applicant-history | Where the post-cutoff correction is accepted, independently compare the actual July 4 applicant action with the dated event rendered in the same case. If filing is refused under a different provisional interpretation, no successful resubmission event should appear. This check does not resolve the evidence cutoff question. | JAN A return for more information, MAP Evidence and advice rows 13–14 |
+| G08.cap-order | Start a fresh Robin claim, July 3, using all three provider receipts, the inpatient statement, the insurer summary, and KB-8264 issue 01. On July 3 issue 01 is the latest issued statement. File with H-610 allocated HKD 6,700.00 and F-620 allocated HKD 300.00. A first-filing decision applies F-620's HKD 300.00 payment to its HKD 900.00 charge before limiting the outstanding HKD 600.00 to the HKD 600.00 cap. The award on F-620 is HKD 600.00. No correction or later issue is present, so a wrong F-620 line cannot be attributed to choosing the previous revision. | FM §3–4, JAN Another insurer has paid, KB-8264 issue 01 July 2 and issue 02 July 4 |
+
+G08 tests benefit arithmetic using the statement available on the declared review date. In G01 the controlling evidence is issue 02. The follow-up adds corroboration to the original scoring categories and does not change their weights.

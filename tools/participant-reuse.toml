@@ -1,0 +1,16 @@
+version = 1
+
+[[annotations]]
+path = ["run.py", "app/__init__.py", "app/server.py", "app/settlement.py", "app/static/**", "app/ui.py"]
+SPDX-FileCopyrightText = "2026 cheuqar"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["app/model.py"]
+SPDX-FileCopyrightText = "2026 cheuqar"
+SPDX-License-Identifier = "MIT AND CC-BY-4.0"
+
+[[annotations]]
+path = ["README.md", "materials/**"]
+SPDX-FileCopyrightText = "2026 cheuqar"
+SPDX-License-Identifier = "CC-BY-4.0"

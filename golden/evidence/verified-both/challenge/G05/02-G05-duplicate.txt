@@ -1,0 +1,59 @@
+Skip to main content
+Harbor Fern
+Claims workspace
+IR
+Ivo Reed
+Self-insured member
+Switch account
+My claims
+Lab date
+Set date
+← Back to claims
+HF-C00001
+
+Medical claim for Ivo Reed
+
+Submitted
+Cover and identity
+Policy number
+HF-3091
+Insured person
+Ivo Reed
+Policyholder
+Ivo Reed
+Applicant
+Ivo Reed
+Registered payee
+Ivo Reed
+Relationship
+Self
+Care
+Admission date
+18 Jun 2026
+Discharge date
+19 Jun 2026
+Submitted expenses
+Receipt	Expense	Claimed	Other insurer paid
+I-618
+Elder Quay Medical Centre
+	Inpatient
+18 Jun 2026
+	HKD 1,175.45	HKD 0.00
+Other insurance
+No
+Total paid by other insurer
+HKD 0.00
+Evidence
+receipt-i-618.pdf
+Receipt · I-618 · 3 KB
+inpatient-statement-i-618.pdf
+Medical document · I-618 · 3 KB
+Claim history
+Submitted
+Ivo Reed · Revision 1
+1 Jul 2026
+Draft created
+Ivo Reed
+1 Jul 2026
+Harbor Fern Claims
+Local training environment · Fictional records

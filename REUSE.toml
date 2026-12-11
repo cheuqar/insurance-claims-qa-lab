@@ -1,0 +1,16 @@
+version = 1
+
+[[annotations]]
+path = [".gitattributes", ".gitignore", "run.py", "app/__init__.py", "app/server.py", "app/settlement*.py", "app/static/**", "app/ui.py", "tests/**", "tools/*.py", "tools/*.toml", "golden/replay.py", "golden/requirements.txt", "golden/review/*.cjs", "golden/review/*.mjs", "golden/review/*.js", "golden/review/*.py", "golden/review/requirements*.txt"]
+SPDX-FileCopyrightText = "2026 cheuqar"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["app/model.py"]
+SPDX-FileCopyrightText = "2026 cheuqar"
+SPDX-License-Identifier = "MIT AND CC-BY-4.0"
+
+[[annotations]]
+path = ["README.md", "docs/**", "instructor/**", "materials/**", "tools/*.md", "golden/*.md", "golden/*.json", "golden/source-sha256.txt", "golden/evidence/**", "golden/review/*.md", "golden/review/*.json", "golden/review/evidence/**"]
+SPDX-FileCopyrightText = "2026 cheuqar"
+SPDX-License-Identifier = "CC-BY-4.0"

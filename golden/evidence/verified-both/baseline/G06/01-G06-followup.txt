@@ -1,0 +1,110 @@
+Skip to main content
+Harbor Fern
+Claims workspace
+TP
+Tess Park
+Claims assessor
+Switch account
+Review queue
+Lab date
+Set date
+← Back to review queue
+HF-C00001
+
+Medical claim for Robin Vale
+
+Partially approved
+
+Decision recorded.
+
+Decision
+HKD 1,200.00 approved
+Receipt	Expense	Claimed	Other insurer paid	Approved	Reason
+QAD00
+Fernbridge Children's Centre
+	Follow-up
+12 Jun 2026
+	HKD 900.00	HKD 0.00	HKD 0.00	Treatment falls outside the discharge follow-up period.
+QAD01
+Fernbridge Children's Centre
+	Follow-up
+13 Jun 2026
+	HKD 900.00	HKD 0.00	HKD 600.00	Eligible balance reduced to the follow-up visit limit.
+QAD30
+Fernbridge Children's Centre
+	Follow-up
+12 Jul 2026
+	HKD 900.00	HKD 0.00	HKD 600.00	Eligible balance reduced to the follow-up visit limit.
+QAD31
+Fernbridge Children's Centre
+	Follow-up
+13 Jul 2026
+	HKD 900.00	HKD 0.00	HKD 0.00	Treatment falls outside the discharge follow-up period.
+Decision letter
+Remittance advice
+Cover and identity
+Policy number
+HF-2048
+Insured person
+Robin Vale
+Policyholder
+Ellis Vale
+Applicant
+Mara Vale
+Registered payee
+Mara Vale
+Relationship
+Parent and registered representative
+Care
+Admission date
+10 Jun 2026
+Discharge date
+12 Jun 2026
+Submitted expenses
+Receipt	Expense	Claimed	Other insurer paid
+QAD00
+Fernbridge Children's Centre
+	Follow-up
+12 Jun 2026
+	HKD 900.00	HKD 0.00
+QAD01
+Fernbridge Children's Centre
+	Follow-up
+13 Jun 2026
+	HKD 900.00	HKD 0.00
+QAD30
+Fernbridge Children's Centre
+	Follow-up
+12 Jul 2026
+	HKD 900.00	HKD 0.00
+QAD31
+Fernbridge Children's Centre
+	Follow-up
+13 Jul 2026
+	HKD 900.00	HKD 0.00
+Other insurance
+No
+Total paid by other insurer
+HKD 0.00
+Evidence
+QAD00.pdf
+Receipt · QAD00 · 1 KB
+QAD01.pdf
+Receipt · QAD01 · 1 KB
+QAD30.pdf
+Receipt · QAD30 · 1 KB
+QAD31.pdf
+Receipt · QAD31 · 1 KB
+Claim history
+Partially approved
+Tess Park · Revision 1
+15 Jul 2026
+Submitted
+Mara Vale · Revision 1
+15 Jul 2026
+Draft created
+Mara Vale
+15 Jul 2026
+Revision 1 · 15 Jul 2026
+Harbor Fern Claims
+Local training environment · Fictional records

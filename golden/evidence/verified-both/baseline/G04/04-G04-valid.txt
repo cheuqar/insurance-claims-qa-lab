@@ -1,0 +1,80 @@
+Skip to main content
+Harbor Fern
+Claims workspace
+MV
+Mara Vale
+Registered representative
+Switch account
+My claims
+Lab date
+Set date
+← Back to claims
+HF-C00001
+
+Medical claim for Robin Vale
+
+Submitted
+
+Claim submitted.
+
+Cover and identity
+Policy number
+HF-2048
+Insured person
+Robin Vale
+Policyholder
+Ellis Vale
+Applicant
+Mara Vale
+Registered payee
+Mara Vale
+Relationship
+Parent and registered representative
+Care
+Admission date
+10 Jun 2026
+Discharge date
+12 Jun 2026
+Submitted expenses
+Receipt	Expense	Claimed	Other insurer paid
+H-610
+Fernbridge Children's Centre
+	Inpatient
+10 Jun 2026
+	HKD 12,000.00	HKD 7,000.00
+F-620
+Fernbridge Children's Centre
+	Follow-up
+20 Jun 2026
+	HKD 900.00	HKD 0.00
+C-612
+Fernbridge Children's Centre
+	Companion
+12 Jun 2026
+	HKD 400.00	HKD 0.00
+Other insurance
+Yes
+Total paid by other insurer
+HKD 7,000.00
+Evidence
+receipt-h-610.pdf
+Receipt · H-610 · 3 KB
+receipt-f-620.pdf
+Receipt · F-620 · 3 KB
+receipt-c-612.pdf
+Receipt · C-612 · 3 KB
+kitebridge-payment-summary.pdf
+Other insurer summary · 3 KB
+inpatient-statement-h-610.pdf
+Medical document · H-610 · 3 KB
+kitebridge-itemised-statement-02.pdf
+Other insurer itemised statement · 3 KB
+Claim history
+Submitted
+Mara Vale · Revision 1
+4 Jul 2026
+Draft created
+Mara Vale
+4 Jul 2026
+Harbor Fern Claims
+Local training environment · Fictional records

@@ -1,0 +1,88 @@
+Skip to main content
+Harbor Fern
+Claims workspace
+IR
+Ivo Reed
+Self-insured member
+Switch account
+My claims
+Lab date
+Set date
+← Back to claims
+HF-C00001
+
+Medical claim for Ivo Reed
+
+Draft
+
+Upload a provider-issued medical document for the inpatient stay.
+
+Cover and identity
+Care
+Expenses
+Evidence
+Declaration
+Claim history
+Cover and identity
+Policy number
+HF-3091
+Insured person
+Ivo Reed
+Policyholder
+Ivo Reed
+Applicant
+Ivo Reed
+Registered payee
+Ivo Reed
+Relationship
+Self
+Care
+Admission date
+Discharge date
+Care notes (optional)
+Expenses
+
+Enter amounts in HKD. Add a separate expense for each receipt.
+
+Expense 1
+Expense type
+Choose type
+Inpatient
+Follow-up
+Companion
+Service date
+Provider
+Receipt reference
+Claimed amount
+Other insurer paid
+Remove expense
+Add expense
+Other insurance
+No
+Yes
+Total paid by other insurer
+Evidence
+receipt-i-618.pdf
+Receipt · I-618 · 3 KB
+Remove
+Evidence type
+Choose type
+Receipt
+Other insurer summary
+Other insurer itemised statement
+Medical document
+Associated receipt reference (optional)
+Choose file
+PDF, PNG, JPEG or TXT up to 8 MB each.
+Upload attachment
+Declaration
+Filing declaration
+I confirm the expense and other insurance details are accurate and I am authorised to file this claim.
+Save draft
+Submit claim
+Claim history
+Draft created
+Ivo Reed
+1 Jul 2026
+Harbor Fern Claims
+Local training environment · Fictional records

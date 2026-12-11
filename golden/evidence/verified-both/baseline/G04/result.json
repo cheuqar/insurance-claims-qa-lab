@@ -1,0 +1,459 @@
+{
+  "profile": "baseline",
+  "case": "G04",
+  "execution": "complete",
+  "execution_reason": null,
+  "checks": [
+    {
+      "check": "G04.total",
+      "outcome": "pass",
+      "note": {
+        "declared": "7000.01",
+        "line_total": "7000.00",
+        "still_draft": true
+      },
+      "account": "Mara Vale",
+      "utc": "2026-12-11T04:44:58+00:00",
+      "evidence": [
+        "01-G04-total.txt",
+        "01-G04-total.png"
+      ],
+      "url_path": "/claims/1/edit"
+    },
+    {
+      "check": "G04.over",
+      "outcome": "pass",
+      "note": {
+        "line_charge": "12000.00",
+        "line_paid": "13000.00",
+        "still_draft": true
+      },
+      "account": "Mara Vale",
+      "utc": "2026-12-11T04:44:58+00:00",
+      "evidence": [
+        "02-G04-over.txt",
+        "02-G04-over.png"
+      ],
+      "url_path": "/claims/1/edit"
+    },
+    {
+      "check": "G04.zero",
+      "outcome": "pass",
+      "note": {
+        "followup_charge": "0.00",
+        "still_draft": true
+      },
+      "account": "Mara Vale",
+      "utc": "2026-12-11T04:44:58+00:00",
+      "evidence": [
+        "03-G04-zero.txt",
+        "03-G04-zero.png"
+      ],
+      "url_path": "/claims/1/edit"
+    },
+    {
+      "check": "G04.valid",
+      "outcome": "pass",
+      "note": "Corrected source amounts and complete evidence.",
+      "account": "Mara Vale",
+      "utc": "2026-12-11T04:44:58+00:00",
+      "evidence": [
+        "04-G04-valid.txt",
+        "04-G04-valid.png"
+      ],
+      "url_path": "/claims/1"
+    }
+  ],
+  "browser_requests": [
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/login",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/date",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/new",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/verify",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/start",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 422
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 422
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 422
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "POST",
+      "path": "/claims/1/edit",
+      "status": 303
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/claims/1",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/app.js",
+      "status": 200
+    },
+    {
+      "account": "Mara Vale",
+      "method": "GET",
+      "path": "/static/style.css",
+      "status": 200
+    }
+  ]
+}
