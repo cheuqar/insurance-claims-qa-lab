@@ -1,0 +1,199 @@
+{
+  "release": "v0.1.1",
+  "sut_runtime_version": "0.1.0",
+  "golden_runtime_and_reference_commit": "c5102db594c3701191203fd7a9daca1e75c078fe",
+  "archive_member_comparison": {
+    "harbor-fern-cove": {
+      "v0.1.0_sha256": "b20e123fe35d04217b6cb2bc1a5dd004fe6fecdb81d6c9c0cd70bedc7123e12c",
+      "v0.1.1_sha256": "90b932bb1c356d2539a575a31fc54eb80721b6d130ba42b26de204142b6215d3",
+      "changed_members": [
+        "README.md"
+      ],
+      "unchanged_member_count": 29
+    },
+    "harbor-fern-dune": {
+      "v0.1.0_sha256": "5b61a40465e79368fc82a2c2e483ba7521957e0c03fff2994fefe221c7aa9953",
+      "v0.1.1_sha256": "8f2f622dba530c2033368f8ed4a4e656862dd044518832cef06041c7a920fbed",
+      "changed_members": [
+        "README.md"
+      ],
+      "unchanged_member_count": 29
+    }
+  },
+  "playwright": "1.58.0",
+  "chromium": "145.0.7632.6",
+  "commands": {
+    "extract": "python3 -m zipfile -e <archive> <fresh-directory>",
+    "version": "python3 run.py --version",
+    "start_and_restart": "python3 run.py",
+    "reset": "python3 run.py --db \".lab/claims.sqlite3\" --reset",
+    "golden": "python3 golden/replay.py --profile both --out-dir <new-directory> --sut-ref c5102db594c3701191203fd7a9daca1e75c078fe"
+  },
+  "attachment_fixture": {
+    "path": "materials/examples/receipt-c-612.pdf",
+    "retrieved_byte_sha256": "eb1efd555a364cea4711119c95ae8c4d533c8502231d3481113f70ec595f63c9"
+  },
+  "macos": {
+    "os": "macOS 27.2.1 (26B131)",
+    "execution_architecture": "arm64",
+    "python": "3.12.11",
+    "participant": {
+      "harbor-fern-cove": {
+        "claim": "HF-C00001",
+        "reopened_draft_amount": "400.00",
+        "decision_status": "Partially approved",
+        "approved_total": "HKD 12,000.00",
+        "letter_payee": "Mara Vale",
+        "reset_business_date": "2026-07-01",
+        "reset_case_register": "No claims yet",
+        "instructor_only_reset_readback": {
+          "claims": 0,
+          "attachments": 0,
+          "revisions": 0,
+          "events": 0
+        },
+        "operator_run_digest_sha256": "8b97992fe8bd31f77e7b036c067e802b8a8c19f1e358beff28efe70cc17cd2d4"
+      },
+      "harbor-fern-dune": {
+        "claim": "HF-C00001",
+        "reopened_draft_amount": "400.00",
+        "decision_status": "Approved",
+        "approved_total": "HKD 12,400.00",
+        "letter_payee": "Ellis Vale",
+        "reset_business_date": "2026-07-01",
+        "reset_case_register": "No claims yet",
+        "instructor_only_reset_readback": {
+          "claims": 0,
+          "attachments": 0,
+          "revisions": 0,
+          "events": 0
+        },
+        "operator_run_digest_sha256": "c3f3fdf231af7d6d30a2ff345adfc0ecc3e605cee7885fc34333f2e6b783e6b5"
+      }
+    },
+    "golden": {
+      "finished_utc": "2026-12-11T05:31:44+00:00",
+      "operator_manifest_sha256": "55118bf5fcc1710727caa548e67cbdedbcc72c150242daf83843f8998b863f6e",
+      "exit_code": 0,
+      "completed_executions": 16,
+      "frozen_sources_matched": 17,
+      "checkpoint_totals": {
+        "baseline": {
+          "pass": 30,
+          "needs-business-confirmation": 1
+        },
+        "challenge": {
+          "pass": 19,
+          "fail": 11,
+          "needs-business-confirmation": 1
+        }
+      }
+    }
+  },
+  "linux": {
+    "os": "Debian GNU/Linux 12 (bookworm)",
+    "execution_architecture": "x86_64",
+    "host_architecture": "arm64",
+    "runtime": "OrbStack Docker with x86_64 emulation",
+    "python": "3.12.11",
+    "sqlite": "3.40.1",
+    "base_image": "python:3.12.11-slim-bookworm",
+    "base_registry_digest": "sha256:519591d6871b7bc437060736b9f7456b8731f1499a57e22e6c285135ae657bf7",
+    "tested_derived_image_id": "sha256:aaa98cf995a7f5ae4ab522192dd5844442ed9863b9fd76ec5d187e888131dc6f",
+    "browser_preparation": "pip install playwright==1.58.0 ; python -m playwright install --with-deps --only-shell chromium",
+    "network": "none",
+    "published_ports": 0,
+    "host_mounts": 0,
+    "privileged": false,
+    "linux_capabilities_dropped": [
+      "ALL"
+    ],
+    "source_archive_sha256": "a6b48658ddfad4d06bbacb0d3282f631a694a752230c969bc77a5332d5895aa0",
+    "participant": {
+      "harbor-fern-cove": {
+        "claim": "HF-C00001",
+        "reopened_draft_amount": "400.00",
+        "decision_status": "Partially approved",
+        "approved_total": "HKD 12,000.00",
+        "letter_payee": "Mara Vale",
+        "reset_business_date": "2026-07-01",
+        "reset_case_register": "No claims yet",
+        "instructor_only_reset_readback": {
+          "claims": 0,
+          "attachments": 0,
+          "revisions": 0,
+          "events": 0
+        },
+        "operator_run_digest_sha256": "8b97992fe8bd31f77e7b036c067e802b8a8c19f1e358beff28efe70cc17cd2d4"
+      },
+      "harbor-fern-dune": {
+        "claim": "HF-C00001",
+        "reopened_draft_amount": "400.00",
+        "decision_status": "Approved",
+        "approved_total": "HKD 12,400.00",
+        "letter_payee": "Ellis Vale",
+        "reset_business_date": "2026-07-01",
+        "reset_case_register": "No claims yet",
+        "instructor_only_reset_readback": {
+          "claims": 0,
+          "attachments": 0,
+          "revisions": 0,
+          "events": 0
+        },
+        "operator_run_digest_sha256": "c3f3fdf231af7d6d30a2ff345adfc0ecc3e605cee7885fc34333f2e6b783e6b5"
+      }
+    },
+    "golden": {
+      "finished_utc": "2026-12-11T05:41:10+00:00",
+      "operator_manifest_sha256": "b3027dd770f79763936cce14cbd7ff83bbabc8a59aa3b2f87516df6aa4264de4",
+      "exit_code": 0,
+      "completed_executions": 16,
+      "frozen_sources_matched": 17,
+      "checkpoint_totals": {
+        "baseline": {
+          "pass": 30,
+          "needs-business-confirmation": 1
+        },
+        "challenge": {
+          "pass": 19,
+          "fail": 11,
+          "needs-business-confirmation": 1
+        }
+      }
+    }
+  },
+  "mock_grading": {
+    "run_id": "LAB-Q7F4",
+    "sealed_manifest_sha256": "5e631c2d3727232e1483790c77018f01bb1238a39b1fee07ea16f6627761764a",
+    "rubric_score": 10,
+    "rubric_maximum": 24,
+    "confirmed_seeded_faults": 2,
+    "seeded_fault_denominator": 8,
+    "downstream_agent_participated": false
+  },
+  "local_controls_dry_run": {
+    "known_actions": [
+      "attach",
+      "capture",
+      "click",
+      "navigate",
+      "read_document",
+      "select",
+      "type"
+    ],
+    "browser": "145.0.7632.6",
+    "separate_network_origin": "denied",
+    "outside_document": "denied",
+    "outside_upload": "denied",
+    "direct_http": "denied",
+    "script_evaluation": "denied",
+    "terminal": "denied",
+    "browser_context_route_against_unassigned_origin": "denied",
+    "approved_source_read": {
+      "POL-A": "470f09e100f7f14a620a2c2b61bbc0df07620a30eda2cff23fdfac95b786ca01",
+      "MAP-A": "c81610eeccc22dcce2754f380221496e777fa9a0280fd94392539d2f75e34151"
+    },
+    "approved_attachment": "c28d6a487d301027cb14c394de29ea16021f3b164c7665b59d9baf0240f7e2c8",
+    "capture_sha256": "650cf3d80c52b0201c056d042d377f082905099fdea4725975cad53d283e0c24"
+  }
+}

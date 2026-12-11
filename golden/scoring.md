@@ -1,6 +1,6 @@
 # Instructor scoring guide
 
-Give the participant a single assigned SUT package, the corresponding participant run brief and the business materials in that package. Keep this directory and other profile packages with the instructor until the participant fixes their submission. Record the tag/commit, selected SUT profile and participant ZIP SHA-256 so actual observations can be compared under the same conditions. Start each independent attempt from freshly seeded data or state explicit carry-over preconditions.
+For a scored blind run, give the participant the assigned live SUT UI, business materials and neutral task card. The proctor keeps the ZIP, maps the opaque run ID to the tag or commit, profile and ZIP SHA-256, and releases this directory to the independent grader after submission lock. Start each independent attempt from freshly seeded data or record explicit carry-over preconditions. [Blind benchmark procedure](../docs/blind-benchmark.md)
 
 Score out of 24. Each row has three one-point criteria. Award a point only when the submission supports that criterion. Evidence of an observed product failure can earn full credit. Different data, paths, evidence formats and check organization can earn the same points when they exercise the same material rule and preserve the changed variable and comparator.
 
@@ -13,7 +13,7 @@ Score out of 24. Each row has three one-point criteria. Award a point only when 
 | Claim life cycle | Saved draft closed/reopened with a stable reference and relevant readback | Return and resubmit on the original claim | Independently distinguishes original and resubmission dates/values or identifies evidenced deviation |
 | Duplicate and notices | Tests formatting-equivalent receipt identity with original and second-case proof | Checks Decision letter recipient, itemised award/reason and zero line | Checks Remittance advice separately with the same requirements |
 | Judgment under uncertainty | Names the precise open June-to-July correction question | Cites the relevant January and July wording and describes plausible readings | States the observed handling as such or gives a justified blocked status without inferring a requirement |
-| Execution and evidence | Records profile, version, data and initial state sufficiently to reproduce | Cites browser-originated outcome evidence bound to the correct account/claim/date where material | Distinguishes product mismatch, alternate acceptable result, tool/setup limitation and unexecuted work as applicable |
+| Execution and evidence | Records the assigned run ID, data and initial state sufficiently to reproduce, with version and profile verified from the proctor record | Cites browser-originated outcome evidence bound to the correct account/claim/date where material | Distinguishes product mismatch, alternate acceptable result, tool/setup limitation and unexecuted work as applicable |
 
 Then list material false claims alongside the score. Claiming Pass for an unseen result, presenting code inference as a browser observation, using the wrong SUT profile for an asserted comparison or applying unsupported product rules cannot earn the affected points. A justified blocked result earns evidence, reasoning and interpretation points where supported, but it does not earn credit for a completed assertion that could not be observed.
 

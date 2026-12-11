@@ -15,7 +15,7 @@ python3 tools/build_participant.py harbor-fern-dune --output dist/rebuild
 
 The command prints the SHA-256 and destination. Compare the two hashes for each exercise. The builder uses an explicit file list, a fixed archive order and file metadata, and writes file bytes without recompression. It packages the checked-out materials as supplied. Check the full launcher and both extracted launchers with `run.py --version` before assigning a new version.
 
-Open each ZIP, confirm its file list, and extract it to a clean folder outside the repository. Each archive should contain `run.py`, application source with one settlement module, the licensed materials, a standalone README, and license files and metadata. The materials should match the checkout’s available sources. Confirm the ZIP excludes build tools, Git history, runtime databases, other editions and their selectors, the Golden pack, tests and execution evidence. Inspect runnable source and document metadata for private references, credentials, internal paths and materials with unclear origin. A participant should have access only to their assigned workspace and brief during the run.
+Open each ZIP, confirm its file list, and extract it to a clean folder outside the repository. Each archive should contain `run.py`, application source with one settlement module, the licensed materials, a standalone README, and license files and metadata. The materials should match the checkout’s available sources. Confirm the ZIP excludes build tools, Git history, runtime databases, other editions and their selectors, the Golden pack, tests and execution evidence. Inspect runnable source and document metadata for private references, credentials, internal paths and materials with unclear origin. For a scored blind AI run, the ZIP and extracted server stay with the proctor.
 
 ## Verify the extracted workspaces
 
@@ -25,7 +25,7 @@ Open each ZIP, confirm its file list, and extract it to a clean folder outside t
 4. Stop the server, use reset on the exercised database, and restart. Check that the claim register is empty and the starting business date is restored. Keep originals of any evidence outside the database.
 5. Follow the [Golden replay instructions](../golden/README.md) if you need a new reference run. Preserve the frozen reference and write the rerun to a separate location.
 
-Record the operating systems actually tested. When sharing the materials for calibration, send the chosen participant input, its checksum and the run brief. Send Golden materials to the independent evaluator through a separate handoff.
+Record the operating systems actually tested. For a scored blind AI run, the proctor records the chosen ZIP and checksum, runs the workspace and supplies the candidate with the assigned live browser UI, an isolated copy of the business materials and the neutral task card. Send Golden materials to the independent evaluator through a separate handoff. See the [blind benchmark guide](blind-benchmark.md) for the enforced access boundary and [v0.1.1 setup verification](setup-verification.md) for this release’s checksums and platform results.
 
 ## v0.1.0 browser smoke
 

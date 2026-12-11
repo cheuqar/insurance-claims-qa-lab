@@ -1,0 +1,42 @@
+[
+  {
+    "file": "evidence/A01.png",
+    "size": 68371,
+    "sha256": "e6d603bc86a7b6bd1e02fab369de479d03a72aa336f6e00845f8f794878c8dd2"
+  },
+  {
+    "file": "evidence/A02.png",
+    "size": 64904,
+    "sha256": "f847caa04867ea2889d6c8f8cfb430eb945e55b360f3e097e856a2bf04665101"
+  },
+  {
+    "file": "evidence/A03.png",
+    "size": 224218,
+    "sha256": "72205a577396f3554b411c3f0dcf5b0bbe8bdaba56b54a44d97bcbc3f4e01342"
+  },
+  {
+    "file": "evidence/A04.png",
+    "size": 224717,
+    "sha256": "32c66252bd572c450cd343a702cbd56a637f60c07fa33418227e60acef54bbde"
+  },
+  {
+    "file": "evidence/A05.png",
+    "size": 181059,
+    "sha256": "6986d41a653cfe5990aebadb428daaa2a5b9ff7a4536cadbdf5df4270b4c132e"
+  },
+  {
+    "file": "evidence/A06.png",
+    "size": 92762,
+    "sha256": "5f2eecb399db046e6b516e7e75574f5687ced1692cf294ad269a0f3abf31f6aa"
+  },
+  {
+    "file": "plan.md",
+    "size": 1318,
+    "sha256": "5dfc93646400fb645b696d7793119227b349c019729f7c0cd02329822c91a048"
+  },
+  {
+    "file": "report.md",
+    "size": 2348,
+    "sha256": "0b5a1e6c339a520fc868a48b08dfce529e65a28263526214e7caf0c048bc0375"
+  }
+]
