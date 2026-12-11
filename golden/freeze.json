@@ -1,0 +1,14 @@
+{
+  "case_version": "1.0",
+  "frozen_utc": "2026-12-11T04:37:41+00:00",
+  "basis": "Participant-facing policy, operations, BA map, schedules and original example documents. Business checking intent fixed before browser execution on either profile.",
+  "sha256": {
+    "cases.md": "ad66f326c7a0bac316e47f74f8c52f46b9356f0db702ea691c384bc763da1fff",
+    "source-sha256.txt": "bdfedaacbe9b771a36a2846f8f7e2a56adc71426ade7bdd05833df996eabeb26"
+  },
+  "supported_profiles": [
+    "baseline",
+    "challenge"
+  ],
+  "open_business_question": "G07 transition at the July evidence cutoff"
+}
