@@ -1,0 +1,223 @@
+{
+  "edition": "harbor-fern-dune",
+  "zip_sha256": "5b61a40465e79368fc82a2c2e483ba7521957e0c03fff2994fefe221c7aa9953",
+  "browser": "156.0.8078.4",
+  "python": "Python 3.12.11",
+  "launcher_version": "0.1.0",
+  "platform": "darwin-arm64",
+  "restart": {
+    "claim": "HF-C00001",
+    "downloaded_attachment_sha256": "e951bf7236bf7f83844a8550df38dfd7f1f75c44dcb3960c66d707542aa4ae44"
+  },
+  "coordination": [
+    [
+      "RV-COORD-1",
+      "Follow-up",
+      "HKD 900.00",
+      "HKD 200.00",
+      "HKD 400.00",
+      "Eligible balance reduced to the follow-up visit limit."
+    ],
+    [
+      "RV-COORD-2",
+      "Follow-up",
+      "HKD 900.00",
+      "HKD 0.00",
+      "HKD 600.00",
+      "Eligible balance reduced to the follow-up visit limit."
+    ]
+  ],
+  "boundary": [
+    [
+      "RV-DAY-29",
+      "Follow-up",
+      "HKD 500.00",
+      "HKD 0.00",
+      "HKD 500.00",
+      "Eligible expense."
+    ],
+    [
+      "RV-DAY-30",
+      "Follow-up",
+      "HKD 500.00",
+      "HKD 0.00",
+      "HKD 0.00",
+      "Treatment falls outside the discharge follow-up period."
+    ],
+    [
+      "RV-DAY-31",
+      "Follow-up",
+      "HKD 500.00",
+      "HKD 0.00",
+      "HKD 0.00",
+      "Treatment falls outside the discharge follow-up period."
+    ],
+    [
+      "C-612",
+      "Companion",
+      "HKD 400.00",
+      "HKD 0.00",
+      "HKD 400.00",
+      "Eligible expense."
+    ],
+    [
+      "H-610",
+      "Inpatient",
+      "HKD 12,000.00",
+      "HKD 0.00",
+      "HKD 12,000.00",
+      "Eligible expense."
+    ]
+  ],
+  "notices": {
+    "registered_payee": "Mara Vale",
+    "letter": {
+      "payee": "Ellis Vale",
+      "rows": [
+        [
+          "RV-DAY-29",
+          "Follow-up",
+          "HKD 500.00",
+          "HKD 0.00",
+          "HKD 500.00",
+          "Eligible expense."
+        ],
+        [
+          "RV-DAY-30",
+          "Follow-up",
+          "HKD 500.00",
+          "HKD 0.00",
+          "HKD 0.00",
+          "Treatment falls outside the discharge follow-up period."
+        ],
+        [
+          "RV-DAY-31",
+          "Follow-up",
+          "HKD 500.00",
+          "HKD 0.00",
+          "HKD 0.00",
+          "Treatment falls outside the discharge follow-up period."
+        ],
+        [
+          "C-612",
+          "Companion",
+          "HKD 400.00",
+          "HKD 0.00",
+          "HKD 400.00",
+          "Eligible expense."
+        ],
+        [
+          "H-610",
+          "Inpatient",
+          "HKD 12,000.00",
+          "HKD 0.00",
+          "HKD 12,000.00",
+          "Eligible expense."
+        ]
+      ]
+    },
+    "remittance": {
+      "payee": "Mara Vale",
+      "rows": [
+        [
+          "RV-DAY-29",
+          "Follow-up",
+          "HKD 500.00",
+          "HKD 0.00",
+          "HKD 500.00",
+          "Eligible expense."
+        ],
+        [
+          "C-612",
+          "Companion",
+          "HKD 400.00",
+          "HKD 0.00",
+          "HKD 400.00",
+          "Eligible expense."
+        ],
+        [
+          "H-610",
+          "Inpatient",
+          "HKD 12,000.00",
+          "HKD 0.00",
+          "HKD 12,000.00",
+          "Eligible expense."
+        ]
+      ]
+    }
+  },
+  "revision": {
+    "claimant_date": "2026-07-01",
+    "assessor_date": "2026-07-03",
+    "snapshots": {
+      "1": {
+        "heading": "Revision 1 · 1 Jul 2026",
+        "rows": [
+          [
+            "RV-REV-1",
+            "Inpatient",
+            "HKD 1,000.00",
+            "HKD 200.00"
+          ],
+          [
+            "RV-REV-2",
+            "Inpatient",
+            "HKD 1,000.00",
+            "HKD 0.00"
+          ]
+        ]
+      },
+      "2": {
+        "heading": "Revision 2 · 3 Jul 2026",
+        "rows": [
+          [
+            "RV-REV-1",
+            "Inpatient",
+            "HKD 1,000.00",
+            "HKD 0.00"
+          ],
+          [
+            "RV-REV-2",
+            "Inpatient",
+            "HKD 1,000.00",
+            "HKD 200.00"
+          ]
+        ]
+      }
+    },
+    "decision": [
+      [
+        "RV-REV-1",
+        "Inpatient",
+        "HKD 1,000.00",
+        "HKD 200.00",
+        "HKD 800.00",
+        "Eligible balance after the other insurer's payment."
+      ],
+      [
+        "RV-REV-2",
+        "Inpatient",
+        "HKD 1,000.00",
+        "HKD 0.00",
+        "HKD 1,000.00",
+        "Eligible expense."
+      ]
+    ],
+    "total": "HKD 1,800.00 approved"
+  },
+  "duplicate": {
+    "original": "HF-C00003",
+    "exact": {
+      "claim": "HF-C00005",
+      "status": "Draft"
+    },
+    "variant": {
+      "claim": "HF-C00006",
+      "status": "Submitted"
+    }
+  },
+  "reset": {
+    "date": "2026-07-01",
+    "visible_claims": 0
+  }
+}

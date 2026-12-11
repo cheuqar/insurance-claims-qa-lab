@@ -1,0 +1,53 @@
+Skip to main content
+Harbor Fern
+Claims workspace
+MV
+Mara Vale
+Registered representative
+Switch account
+My claims
+Lab date
+Set date
+← Back to claim
+Print remittance advice
+Harbor Fern Claims
+Remittance advice
+
+Harbor Fern Family Medical
+
+Partially approved
+Claim reference
+HF-C00003
+Policy number
+HF-2048
+Insured person
+Robin Vale
+Payee
+Mara Vale
+Decision date
+15 Jul 2026
+Expense breakdown
+Receipt	Expense	Claimed	Other insurer paid	Approved	Reason
+RV-DAY-29
+Fernbridge Children's Centre
+	Follow-up
+11 Jul 2026
+	HKD 500.00	HKD 0.00	HKD 500.00	Eligible expense.
+C-612
+Fernbridge Children's Centre
+	Companion
+12 Jun 2026
+	HKD 400.00	HKD 0.00	HKD 400.00	Eligible expense.
+H-610
+Fernbridge Children's Centre
+	Inpatient
+10 Jun 2026
+	HKD 12,000.00	HKD 0.00	HKD 12,000.00	Eligible expense.
+
+Payment amount
+HKD 12,900.00
+
+Generated for a fictional claim in the Harbor Fern training environment.
+
+Harbor Fern Claims
+Local training environment · Fictional records

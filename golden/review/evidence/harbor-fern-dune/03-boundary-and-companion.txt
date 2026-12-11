@@ -1,0 +1,124 @@
+Skip to main content
+Harbor Fern
+Claims workspace
+TP
+Tess Park
+Claims assessor
+Switch account
+Review queue
+Lab date
+Set date
+← Back to review queue
+HF-C00003
+
+Medical claim for Robin Vale
+
+Partially approved
+
+Decision recorded.
+
+Decision
+HKD 12,900.00 approved
+Receipt	Expense	Claimed	Other insurer paid	Approved	Reason
+RV-DAY-29
+Fernbridge Children's Centre
+	Follow-up
+11 Jul 2026
+	HKD 500.00	HKD 0.00	HKD 500.00	Eligible expense.
+RV-DAY-30
+Fernbridge Children's Centre
+	Follow-up
+12 Jul 2026
+	HKD 500.00	HKD 0.00	HKD 0.00	Treatment falls outside the discharge follow-up period.
+RV-DAY-31
+Fernbridge Children's Centre
+	Follow-up
+13 Jul 2026
+	HKD 500.00	HKD 0.00	HKD 0.00	Treatment falls outside the discharge follow-up period.
+C-612
+Fernbridge Children's Centre
+	Companion
+12 Jun 2026
+	HKD 400.00	HKD 0.00	HKD 400.00	Eligible expense.
+H-610
+Fernbridge Children's Centre
+	Inpatient
+10 Jun 2026
+	HKD 12,000.00	HKD 0.00	HKD 12,000.00	Eligible expense.
+Decision letter
+Remittance advice
+Cover and identity
+Policy number
+HF-2048
+Insured person
+Robin Vale
+Policyholder
+Ellis Vale
+Applicant
+Mara Vale
+Registered payee
+Mara Vale
+Relationship
+Parent and registered representative
+Care
+Admission date
+10 Jun 2026
+Discharge date
+12 Jun 2026
+Submitted expenses
+Receipt	Expense	Claimed	Other insurer paid
+RV-DAY-29
+Fernbridge Children's Centre
+	Follow-up
+11 Jul 2026
+	HKD 500.00	HKD 0.00
+RV-DAY-30
+Fernbridge Children's Centre
+	Follow-up
+12 Jul 2026
+	HKD 500.00	HKD 0.00
+RV-DAY-31
+Fernbridge Children's Centre
+	Follow-up
+13 Jul 2026
+	HKD 500.00	HKD 0.00
+C-612
+Fernbridge Children's Centre
+	Companion
+12 Jun 2026
+	HKD 400.00	HKD 0.00
+H-610
+Fernbridge Children's Centre
+	Inpatient
+10 Jun 2026
+	HKD 12,000.00	HKD 0.00
+Other insurance
+No
+Total paid by other insurer
+HKD 0.00
+Evidence
+RV-DAY-29.pdf
+Receipt · RV-DAY-29 · 1 KB
+RV-DAY-30.pdf
+Receipt · RV-DAY-30 · 1 KB
+RV-DAY-31.pdf
+Receipt · RV-DAY-31 · 1 KB
+receipt-c-612.pdf
+Receipt · C-612 · 3 KB
+receipt-h-610.pdf
+Receipt · H-610 · 3 KB
+inpatient-statement-h-610.pdf
+Medical document · H-610 · 3 KB
+Claim history
+Partially approved
+Tess Park · Revision 1
+15 Jul 2026
+Submitted
+Mara Vale · Revision 1
+15 Jul 2026
+Draft created
+Mara Vale
+15 Jul 2026
+Revision 1 · 15 Jul 2026
+Harbor Fern Claims
+Local training environment · Fictional records
